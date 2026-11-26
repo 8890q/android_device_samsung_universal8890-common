@@ -1,0 +1,4 @@
+# The legacy daemon probes unused writable registry locations at startup.
+# Trustlets are loaded from /vendor/app/mcRegistry; suppress these probes only.
+dontaudit tee apk_data_file:dir search;
+dontaudit tee system_data_file:dir write;
