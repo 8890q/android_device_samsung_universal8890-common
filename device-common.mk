@@ -449,6 +449,12 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/product_launched_with_m.mk)
 # call the proprietary setup
 $(call inherit-product, vendor/samsung/universal8890-common/universal8890-common-vendor.mk)
 
+# IMS
+$(call inherit-product, hardware/lineage/generic-ims/ims.mk)
+
+PRODUCT_COPY_FILES += \
+    $(COMMON_PATH)/configs/default-permissions-imsstack.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/default-permissions/default-permissions-imsstack.xml
+
 # Legacy HAL system library dependencies
 PRODUCT_PACKAGES += universal8890_linker_config
 PRODUCT_EXTRA_STUB_LIBRARIES += \
