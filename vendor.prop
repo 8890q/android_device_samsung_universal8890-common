@@ -35,8 +35,6 @@ ro.opengles.version=196610
 # RIL
 ro.debug_level=0x494d
 telephony.lteOnCdmaDevice=0
-vendor.sec.rild.libpath=/vendor/lib64/libsec-ril.so
-vendor.sec.rild.libpath2=/vendor/lib64/libsec-ril-dsds.so
 
 # SLSI
 debug.slsi_platform=1

@@ -8,6 +8,7 @@ vendor_internal_prop(vendor_nfc_prop);
 vendor_internal_prop(vendor_omx_prop);
 
 # Radio
+vendor_internal_prop(vendor_cs_call_state_prop)
 vendor_internal_prop(clatd_radio_prop)
 
 # Bluetooth controller firmware version, written by the Bluetooth HAL.

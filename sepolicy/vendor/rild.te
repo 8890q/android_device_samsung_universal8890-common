@@ -69,3 +69,5 @@ r_dir_file(rild, mediaserver);
 set_prop(rild, radio_prop)
 get_prop(rild, vendor_radio_prop)
 set_prop(rild, vendor_radio_prop)
+
+set_prop(rild, vendor_cs_call_state_prop)

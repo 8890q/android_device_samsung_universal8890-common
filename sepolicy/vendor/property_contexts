@@ -23,6 +23,7 @@ vendor.powerhal.audio      u:object_r:vendor_power_prop:s0
 vendor.powerhal.rendering  u:object_r:vendor_power_prop:s0
 
 # Radio
+vendor.calls.state u:object_r:vendor_cs_call_state_prop:s0 exact string
 persist.ril.interfaceconf.       u:object_r:radio_prop:s0
 persist.radio.multisim.          u:object_r:vendor_radio_prop:s0
 ril.clatd.                       u:object_r:clatd_radio_prop:s0

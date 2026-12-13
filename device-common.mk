@@ -354,14 +354,9 @@ PRODUCT_PACKAGES += \
 
 # RIL
 PRODUCT_PACKAGES += \
-    android.hardware.radio@1.2.vendor \
-    android.hardware.radio@1.3.vendor \
-    android.hardware.radio@1.4.vendor \
-    android.hardware.radio.config@1.0.vendor \
-    android.hardware.radio.config@1.1.vendor \
-    android.hardware.radio.config@1.2.vendor \
-    android.hardware.radio.deprecated@1.0.vendor \
-    android.hardware.radio@1.4-service.legacy \
+    android.hardware.radio-service.samsung \
+    libprotobuf-cpp-full-21.7.vendor \
+    libsecril-client \
     init.baseband.rc \
     libxml2.vendor \
     libnetutils.vendor \
