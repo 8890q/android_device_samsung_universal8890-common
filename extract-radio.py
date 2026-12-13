@@ -12,6 +12,8 @@ import struct
 import subprocess
 import urllib.request
 
+from radio_armv8 import lse_to_llsc
+
 REVISION = '46d430305458f07c0ac3e7a37ede410f0cb10f8b'
 BASE_URL = f'https://raw.githubusercontent.com/TheMuppets/proprietary_vendor_samsung_a55x/{REVISION}/proprietary/vendor/lib64/'
 BLOBS = {
@@ -76,7 +78,9 @@ def fixup(path, patchelf):
         soname = subprocess.check_output([patchelf, '--print-soname', str(path)], text=True).strip()
         if soname != path.name:
             subprocess.run([patchelf, '--set-soname', path.name, str(path)], check=True)
-    print(f'{path.name}: {count} LDAPR instructions replaced; sha1 {hashlib.sha1(path.read_bytes()).hexdigest()}')
+    data, atomics = lse_to_llsc(path.read_bytes())
+    path.write_bytes(data)
+    print(f'{path.name}: {count} LDAPR and {atomics} LSE instructions replaced; sha1 {hashlib.sha1(data).hexdigest()}')
 
 
 def main():

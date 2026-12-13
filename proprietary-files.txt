@@ -134,10 +134,10 @@ vendor/lib64/libvkmanager_vendor.so|c251a0386644c03760148177047ddb0c437029e5
 # Refresh with extract-radio.py; the audio/GNSS secril client is built from source.
 vendor/lib64/libVendorSemDataProps.so|68dae919cb8e4a36246fe6c3548fe7faf398bfcb
 vendor/lib64/libVendorSemTelephonyProps.so|7909b36a4887f710b5c9f51a44f2348393056cf8
-vendor/lib64/libsec-ril-impl.so|4eaff63f9415bfab250360ff520c6af50f8a348e|d76aad262d82f8f05499fdc934aaf36d46ea957a
+vendor/lib64/libsec-ril-impl.so|4eaff63f9415bfab250360ff520c6af50f8a348e|fdce9d03491d9bbb86447bb2a45ea89739c9a59c
 vendor/lib64/libsemnativecarrierfeature.so|d78c2d7950e8bb5e156df40c71d5e974d2d09c45|9f0f9bf458c2ebc35e94cff53c0943055b10ecbb
 vendor/lib64/vendor.samsung.hardware.radio-V1-ndk.so|05642682fee7b774b674bee8d5389e42919e2691
-vendor/lib64/vendor.samsung.hardware.radio.channel-V1-ndk.so|0c8caafffe1de898809ff33e5c3ef84a9149588d|44be7a681c89f338a1adc04b4027b65cf022fd96
+vendor/lib64/vendor.samsung.hardware.radio.channel-V1-ndk.so|0c8caafffe1de898809ff33e5c3ef84a9149588d|61a3a16647c4c374db271117cb2af9da5498ec56
 
 # RIL
 vendor/etc/plmn_delta.bin
