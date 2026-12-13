@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (C) 2026 The LineageOS Project
+
+runtime_resource_overlay {
+    name: "CarrierSettingsOverlayUniversal8890",
+    product_specific: true,
+    sdk_version: "current",
+}

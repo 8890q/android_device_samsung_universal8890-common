@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<carrier_config>
+    <!-- Samsung's RIL does not report QoS sessions for pre-Android 12 launch devices.
+         Do not negotiate resource preconditions that cannot be confirmed locally. -->
+    <boolean name="imsvoice.voice_qos_precondition_supported_bool" value="false" />
+    <boolean name="imsvt.video_qos_precondition_supported_bool" value="false" />
+    <boolean name="imsrtt.text_qos_precondition_supported_bool" value="false" />
+    <boolean name="imsemergency.emergency_qos_precondition_supported_bool" value="false" />
+    <boolean name="ims.support_sdp_precondition_bool" value="false" />
+
+    <!-- Incoming calls must not wait for the same unavailable QoS notifications. -->
+    <boolean name="imsvoice.wait_qos_when_local_precondition_not_supported_bool" value="false" />
+
+    <!-- Keep these device constraints authoritative over ImsStack's carrier assets. -->
+    <boolean name="ims.override_public_config_bool" value="false" />
+</carrier_config>

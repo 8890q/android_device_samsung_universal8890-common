@@ -447,6 +447,9 @@ $(call inherit-product, vendor/samsung/universal8890-common/universal8890-common
 # IMS
 $(call inherit-product, hardware/lineage/generic-ims/ims.mk)
 
+PRODUCT_PACKAGES += \
+    CarrierSettingsOverlayUniversal8890
+
 PRODUCT_COPY_FILES += \
     $(COMMON_PATH)/configs/default-permissions-imsstack.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/default-permissions/default-permissions-imsstack.xml
 
