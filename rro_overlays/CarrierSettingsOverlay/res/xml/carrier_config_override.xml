@@ -14,4 +14,8 @@
 
     <!-- Keep these device constraints authoritative over ImsStack's carrier assets. -->
     <boolean name="ims.override_public_config_bool" value="false" />
+
+    <!-- Limit RTP audio packetization to fit the receive jitter buffer's playout window. -->
+    <int name="imsvoice.audio_ptime_millis_int" value="20" />
+    <int name="imsvoice.audio_maxptime_millis_int" value="20" />
 </carrier_config>
