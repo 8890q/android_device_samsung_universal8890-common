@@ -4,3 +4,6 @@ allow hal_gatekeeper_default efs_file:dir search;
 
 allow hal_gatekeeper_default gatekeeper_efs_file:dir search;
 allow hal_gatekeeper_default gatekeeper_efs_file:file rw_file_perms;
+
+allow hal_gatekeeper_default gatekeeper_efs_file:dir { write add_name };
+allow hal_gatekeeper_default gatekeeper_efs_file:file create;
